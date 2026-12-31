@@ -5,16 +5,14 @@ It's great to be able to exchange files using MQTT.
 Since the python code was publicly available, I ported it to esp-idf.   
 
 # Software requirements
-ESP-IDF V4.4/V5.x.   
-ESP-IDF V5.0 is required when using ESP32-C2.   
-ESP-IDF V5.1 is required when using ESP32-C6.   
+ESP-IDF V5.0 or later.   
+ESP-IDF V4.4 release branch reached EOL in July 2024.   
 
 # Installation
 
 ```Shell
 git clone https://github.com/nopnop2002/esp-idf-mqtt-file
 cd esp-idf-mqtt-file
-idf.py set-target {esp32/esp32s2/esp32s3/esp32c2/esp32c3/esp32c6}
 idf.py menuconfig
 idf.py flash
 ```
